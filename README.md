@@ -14,3 +14,4 @@
 * (hangul to pinyin)[https://wonox.github.io/han2pin/han2pin.html]
 * (二十一代集の検索 niju-ichi-daishu)[https://wonox.github.io/nijuichidaishu/array_search.html]
 * (360link unify search)[https://respected-fourth-bar.glitch.me/]
+* (Wikidata 紀要一覧)[https://wonox.github.io/wikidata_kiyo/]
